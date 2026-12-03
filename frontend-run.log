@@ -1,0 +1,42 @@
+
+  VITE v7.3.6  ready in 2825 ms
+
+  ➜  Local:   http://127.0.0.1:5173/
+[vite] connected.
+2:50:12 pm [vite] (client) hmr update /src/styles.css?direct, /src/routes/live.tsx?tsr-split=component, /src/routes/single.tsx?tsr-split=component, /src/routes/multiple.tsx?tsr-split=component
+3:38:22 pm [vite] (client) hmr update /src/styles.css?direct, /src/routes/live.tsx?tsr-split=component, /src/routes/single.tsx?tsr-split=component, /src/routes/multiple.tsx?tsr-split=component
+3:38:22 pm [vite] (client) hmr update /src/styles.css?direct, /src/components/common/PredictionResultCard.tsx
+3:38:22 pm [vite] (client) hmr update /src/styles.css?direct, /src/routes/multiple.tsx, /src/routes/multiple.tsx?tsr-split=component
+3:38:22 pm [vite] (ssr) page reload src/routes/multiple.tsx
+[vite] program reload
+3:39:13 pm [vite] (client) hmr update /src/styles.css?direct, /src/components/common/PredictionResultCard.tsx
+3:39:13 pm [vite] (client) hmr update /src/styles.css?direct, /src/routes/live.tsx, /src/routes/live.tsx?tsr-split=component
+3:39:13 pm [vite] (ssr) page reload src/routes/live.tsx
+3:39:13 pm [vite] (client) hmr update /src/styles.css?direct, /src/routes/multiple.tsx, /src/routes/multiple.tsx?tsr-split=component
+3:39:13 pm [vite] (ssr) page reload src/routes/multiple.tsx
+3:39:13 pm [vite] (client) hmr update /src/styles.css?direct, /src/routes/single.tsx, /src/routes/single.tsx?tsr-split=component
+3:39:13 pm [vite] (ssr) page reload src/routes/single.tsx
+3:39:18 pm [vite] (client) hmr update /src/styles.css?direct, /src/routes/multiple.tsx, /src/routes/multiple.tsx?tsr-split=component
+3:39:18 pm [vite] (ssr) page reload src/routes/multiple.tsx
+3:40:15 pm [vite] (client) hmr update /src/styles.css?direct, /src/routes/index.tsx?tsr-split=component, /src/components/charts/TrendLineChart.tsx, /src/components/metrics/ClassificationTable.tsx, /src/components/charts/PerformanceBarChart.tsx, /src/components/charts/CategoryPieChart.tsx, /src/components/metrics/KpiGrid.tsx, /src/routes/about.tsx?tsr-split=component, /src/components/common/PredictionResultCard.tsx, /src/routes/dataset.tsx?tsr-split=component, /src/routes/multiple.tsx?tsr-split=component, /src/routes/analytics.tsx?tsr-split=component, /src/components/charts/ClassMetricChart.tsx
+3:40:15 pm [vite] (ssr) page reload src/lib/metrics.ts
+3:41:12 pm [vite] (client) hmr update /src/styles.css?direct, /src/routes/index.tsx, /src/routes/index.tsx?tsr-split=component
+3:41:12 pm [vite] (ssr) page reload src/routes/index.tsx
+3:41:30 pm [vite] (client) hmr update /src/styles.css?direct, /src/routes/about.tsx, /src/routes/about.tsx?tsr-split=component
+3:41:30 pm [vite] (ssr) page reload src/routes/about.tsx
+3:42:00 pm [vite] (client) hmr update /src/styles.css?direct, /src/routes/dataset.tsx, /src/routes/dataset.tsx?tsr-split=component
+3:42:00 pm [vite] (ssr) page reload src/routes/dataset.tsx
+3:42:31 pm [vite] (client) hmr update /src/styles.css?direct, /src/components/common/Footer.tsx
+3:42:31 pm [vite] (ssr) page reload src/components/common/Footer.tsx
+3:42:31 pm [vite] (client) hmr update /src/styles.css?direct, /src/routes/analytics.tsx, /src/routes/analytics.tsx?tsr-split=component
+3:42:31 pm [vite] (ssr) page reload src/routes/analytics.tsx
+3:42:31 pm [vite] (client) hmr update /src/styles.css?direct, /src/routes/__root.tsx
+3:42:31 pm [vite] (ssr) page reload src/routes/__root.tsx
+3:43:03 pm [vite] (client) hmr update /src/styles.css?direct, /src/components/metrics/KpiGrid.tsx
+3:43:03 pm [vite] (ssr) page reload src/components/metrics/KpiGrid.tsx
+3:43:03 pm [vite] (client) hmr update /src/styles.css?direct, /src/components/charts/TrendLineChart.tsx
+3:43:03 pm [vite] (ssr) page reload src/components/charts/TrendLineChart.tsx
+3:43:03 pm [vite] (client) hmr update /src/styles.css?direct, /src/components/metrics/ClassificationTable.tsx
+3:43:03 pm [vite] (ssr) page reload src/components/metrics/ClassificationTable.tsx
+3:43:03 pm [vite] (client) hmr update /src/styles.css?direct, /src/routes/analytics.tsx, /src/routes/analytics.tsx?tsr-split=component
+3:43:03 pm [vite] (ssr) page reload src/routes/analytics.tsx
